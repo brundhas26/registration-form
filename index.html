@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+
+<div class="outer-box">
+    <div class="form-container">
+
+        <h1>REGISTRATION FORM</h1>
+
+        <form action="submit.php" method="POST" id="regForm">
+
+            <h3 class="section-title">PERSONAL DETAILS</h3>
+
+            <label>Name</label>
+            <input type="text" name="name" required>
+
+            <label>Address 1</label>
+            <input type="text" name="address1">
+
+            <label>Address 2</label>
+            <input type="text" name="address2">
+
+            <label>City</label>
+            <input type="text" name="city">
+
+            <label>Date of Birth</label>
+            <input type="date" name="dob" required>
+
+
+            <h3 class="section-title">CONTACT DETAILS</h3>
+
+            <label>Email</label>
+            <input type="email" name="email" required>
+
+            <label>Mobile Number</label>
+            <input type="text" name="mobile" required>
+
+            <label>Father’s Name</label>
+            <input type="text" name="father">
+
+            <label>Mother’s Name</label>
+            <input type="text" name="mother">
+
+
+            <h3 class="section-title">OTHER INFORMATION</h3>
+
+            <label>Start Date</label>
+            <input type="date" name="start">
+
+            <label>End Date</label>
+            <input type="date" name="end">
+
+            <label>Time</label>
+            <input type="time" name="time">
+
+            <label>Annual Payment</label>
+            <input type="number" name="payment">
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>
